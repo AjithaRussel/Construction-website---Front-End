@@ -13,7 +13,7 @@ const HeroSection = () => {
 
         <p className="max-w-lg">
           survived not only five centuries, but also the leap into electronic
-          typesetting, remaining essentially unchanged.
+          typesetting,  unchanged.
         </p>
 
         <div className="flex gap-5">

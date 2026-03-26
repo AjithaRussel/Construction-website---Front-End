@@ -33,7 +33,7 @@ const NewProjectSection = () => {
     <div className="border-4 border-gray-100 border-b-orange-500  flex flex-col items-center justify-center text-center p-14">
       <p className="text-xs md:text-sm">EXPLORE THE FEATURES</p>
       <h2 className="text-blue-950 font-bold text-xl">
-        General Contract
+        General 
       </h2><br />
       <FaPlus className="" />
     </div>
